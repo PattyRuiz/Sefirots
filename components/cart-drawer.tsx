@@ -38,7 +38,7 @@ export function CartDrawer() {
     const message = `Hola! Me gustaria ordenar:\n\n${itemsList}\n\nSubtotal: $${subtotal} MXN\n${shippingText}\n${address ? `Direccion: ${address}` : ""}\n\nGracias!`
 
     const encoded = encodeURIComponent(message)
-    window.open(`https://wa.me/5215512345678?text=${encoded}`, "_blank")
+    window.open(`https://wa.me/525530702640?text=${encoded}`, "_blank")
   }
 
   if (!isCartOpen) return null
