@@ -1,44 +1,18 @@
-import type { Metadata, Viewport } from 'next'
-import { Cormorant_Garamond, Inter } from 'next/font/google'
-import { Analytics } from '@vercel/analytics/next'
-import { CartProvider } from '@/components/cart-provider'
-import './globals.css'
-
-const cormorant = Cormorant_Garamond({
-  subsets: ['latin'],
-  weight: ['300', '400', '500', '600', '700'],
-  variable: '--font-cormorant',
-})
-
-const inter = Inter({
-  subsets: ['latin'],
-  variable: '--font-inter',
-})
+import type { Metadata, Viewport } from "next"
+import type { ReactNode } from "react"
+import "./globals.css"
 
 export const metadata: Metadata = {
-  title: 'SEFIROTS - Aceites Esenciales Energeticos',
-  description: 'Activa tu energia. Eleva tu esencia. Mezclas de aceites esenciales inspiradas en la Cabala para elevar tu bienestar.',
+  title: "SEFIROTS · Casa de cosmética artesanal | Ciclo 2027",
+  description: "Cuidado facial y corporal de inspiración ancestral. Conoce la colección, consulta sus ingredientes y haz tu pedido por WhatsApp.",
 }
 
-export const viewport: Viewport = {
-  themeColor: '#fefefe',
-  width: 'device-width',
-  initialScale: 1,
-}
+export const viewport: Viewport = { themeColor: "#fffefa" }
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode
-}>) {
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="es">
-      <body className={`${cormorant.variable} ${inter.variable} font-sans antialiased`}>
-        <CartProvider>
-          {children}
-        </CartProvider>
-        <Analytics />
-      </body>
+    <html lang="es-MX">
+      <body>{children}</body>
     </html>
   )
 }
