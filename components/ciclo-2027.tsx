@@ -1,5 +1,6 @@
 "use client"
 
+import Link from "next/link"
 import { useState, type ReactNode } from "react"
 import content from "./ciclo-2027.json"
 
@@ -35,9 +36,9 @@ export function Ciclo2027() {
         <section className="hero" id="inicio">
           <div className="hero-copy">
             <p className="eyebrow">CASA MEXICANA DE COSMÉTICA ARTESANAL</p>
-            <h1>Honra tu piel.<br /><em>Haz tuyo el ritual.</em></h1>
+            <h1>El arte de <em>honrarte.</em></h1>
             <span className="edition">Ciclo 2027</span>
-            <p className="intro">Cosmética artesanal de inspiración ancestral. Elige tu cuidado facial y corporal por su textura, su uso y lo que dice su etiqueta.</p>
+            <p className="intro">Cosmética artesanal de inspiración ancestral. Cuidados para el rostro y el cuerpo, elegidos por su textura, su gesto y lo que dice su etiqueta.</p>
             <div className="actions">
               <a className="button" href="#ritual">Descubrir la colección</a>
               <WhatsApp className="button light">Hablar por WhatsApp</WhatsApp>
@@ -46,7 +47,7 @@ export function Ciclo2027() {
           <div className="orb-stage" aria-hidden="true"><div className="rings"><div className="orb" /></div><span>LA ESFERA VERDE · FIRMA DE LA CASA</span></div>
         </section>
 
-        <div className="ribbon"><span>El arte de honrarte</span><span>Ingredientes a la vista</span><span>Pedidos por WhatsApp</span></div>
+        <div className="ribbon"><span>Cuidado facial y corporal</span><span>Consulta la etiqueta</span><span>Pedidos por WhatsApp</span></div>
 
         <section className="wrap start" id="ritual" aria-labelledby="ritual-title">
           <div className="section-head"><div><p className="eyebrow">TU RITUAL, A TU RITMO</p><h2 id="ritual-title">¿Por dónde quieres empezar?</h2></div>
@@ -76,8 +77,9 @@ export function Ciclo2027() {
 
         <section className="ingredients" id="ingredientes" aria-labelledby="ingredients-title">
           <div className="wrap split"><div><p className="eyebrow">BIBLIOTECA DE INGREDIENTES</p><h2 id="ingredients-title">Lee lo que eliges.</h2>
-            <p className="intro">La inspiración botánica cuenta una historia. La etiqueta te dice qué contiene la pieza que vas a comprar.</p>
-            <WhatsApp className="textlink" message="Hola, Sefirots. ¿Me comparten la etiqueta y la ficha de ingredientes de una pieza?">Solicitar una etiqueta</WhatsApp>
+            <p className="intro">La inspiración botánica cuenta una historia. La etiqueta te dice qué contiene la presentación que vas a comprar.</p>
+            <p>Por ahora, solicita por WhatsApp la lista de ingredientes de la pieza que te interesa. No sustituimos la lista completa por una selección de ingredientes destacados.</p>
+            <WhatsApp className="textlink" message="Hola, Sefirots. ¿Me comparten la etiqueta vigente y la lista completa de ingredientes de esta presentación: ___?">Pedir la lista de ingredientes</WhatsApp>
           </div><dl className="index">
             <div><dt>Nombre y presentación</dt><dd>Revisa el nombre y el contenido neto en el envase.</dd></div>
             <div><dt>Lista de ingredientes</dt><dd>Consulta la lista de la presentación exacta; no todas las fórmulas son iguales.</dd></div>
@@ -89,15 +91,15 @@ export function Ciclo2027() {
         <section className="wrap blog" id="cuaderno" aria-labelledby="blog-title">
           <div className="section-head"><div><p className="eyebrow">EL BLOG DE LA CASA</p><h2 id="blog-title">Cuaderno Sefirots</h2></div>
             <p>Notas para entender una etiqueta y elegir con calma.</p></div>
-          <div className="journal">{content.articles.map((article) => <details key={article.id} id={article.id}>
-            <summary><span className="meta">{article.category}</span><strong>{article.title}</strong><span>{article.deck}</span></summary>
-            <div className="article-copy">{article.paragraphs.map((p) => <p key={p}>{p}</p>)}</div>
-          </details>)}</div>
+          <div className="editorial-grid">{content.articles.map((article) => <article className="editorial-card" key={article.id} id={article.id}>
+            <span className="meta">{article.category}</span><h3><Link href={`/cuaderno/${article.id}`}>{article.title}</Link></h3><p>{article.deck}</p>
+          </article>)}</div>
+          <div className="journal-action"><Link className="button light" href="/cuaderno">Ver el Cuaderno completo</Link></div>
         </section>
 
         <section className="community" id="circulo" aria-labelledby="community-title">
           <div className="wrap split"><div><p className="eyebrow">COMUNIDAD DE WHATSAPP</p><h2 id="community-title">Círculo Sefirots</h2><p className="subtitle">Belleza Consciente</p></div>
-            <div><p className="intro">Un espacio para hablar de ingredientes, etiquetas y los pequeños gestos de cuidado que disfrutas.</p>
+            <div><p className="intro">Una comunidad de cosmética funcional y consciente. Aquí compartimos lecturas de etiquetas, ideas de cuidado y novedades de la casa.</p>
               <a className="button light" href={community} target="_blank" rel="noopener noreferrer">Unirme al Círculo</a>
               <p className="note">Entrar es voluntario. En un grupo de WhatsApp otras personas pueden ver tu número. Para comprar, usa el chat privado de la tienda.</p></div></div>
         </section>
