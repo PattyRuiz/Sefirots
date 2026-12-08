@@ -1,0 +1,168 @@
+{
+  "products": [
+    {
+      "category": "Rostro",
+      "name": "Espuma Limpiadora Facial",
+      "description": "Una pieza de limpieza para el cuidado del rostro.",
+      "pastel": "azul"
+    },
+    {
+      "category": "Rostro",
+      "name": "Tónico Facial",
+      "description": "Un tónico para quien prefiere elegir su rutina paso a paso.",
+      "pastel": "salvia"
+    },
+    {
+      "category": "Rostro",
+      "name": "Sérum Facial",
+      "description": "Un formato para el cuidado facial. Pregunta por la ficha de la presentación disponible.",
+      "pastel": "champan"
+    },
+    {
+      "category": "Rostro",
+      "name": "Aceite Facial de Rosa Mosqueta",
+      "description": "Un aceite facial de la colección de rostro. Confirma el nombre y la etiqueta de la presentación antes de elegir.",
+      "pastel": "durazno"
+    },
+    {
+      "category": "Rostro",
+      "name": "Leche Facial Humectante",
+      "description": "Cuidado facial en formato de leche.",
+      "pastel": "lavanda"
+    },
+    {
+      "category": "Rostro",
+      "name": "Bruma Facial",
+      "description": "Cuidado para el rostro en formato de bruma.",
+      "pastel": "menta"
+    },
+    {
+      "category": "Rostro",
+      "name": "Elixir Nocturno",
+      "description": "Una pieza de la colección facial para el ritual de noche.",
+      "pastel": "lavanda"
+    },
+    {
+      "category": "Cuerpo",
+      "name": "Crema Corporal",
+      "description": "Un formato clásico de cuidado corporal.",
+      "pastel": "arena"
+    },
+    {
+      "category": "Cuerpo",
+      "name": "Manteca Corporal",
+      "description": "Otra forma de elegir tu cuidado corporal: el formato manteca.",
+      "pastel": "perla"
+    },
+    {
+      "category": "Cuerpo",
+      "name": "Leche Corporal Humectante",
+      "description": "Cuidado corporal en formato de leche.",
+      "pastel": "salvia"
+    },
+    {
+      "category": "Cuerpo",
+      "name": "Gel de Ducha",
+      "description": "Un básico para el momento de la ducha.",
+      "pastel": "menta"
+    },
+    {
+      "category": "Cuerpo",
+      "name": "Gel de Ducha de Miel",
+      "description": "Una versión de la colección de ducha. Consulta su lista de ingredientes, sin inferir la fórmula por el nombre.",
+      "pastel": "champan"
+    },
+    {
+      "category": "Cuerpo",
+      "name": "Sales de Baño",
+      "description": "Una opción de cuidado corporal para el momento del baño.",
+      "pastel": "rosa"
+    },
+    {
+      "category": "Cuerpo",
+      "name": "Aceite para Masajes",
+      "description": "Un formato para acompañar el gesto del masaje.",
+      "pastel": "salvia"
+    },
+    {
+      "category": "Cuerpo",
+      "name": "Body Mist",
+      "description": "Una fragancia corporal. Pregunta por la presentación y sus indicaciones.",
+      "pastel": "azul"
+    },
+    {
+      "category": "Botánica",
+      "name": "Gel Herbal Ancestral",
+      "description": "Gel de la colección botánica. Consulta la etiqueta y sus indicaciones antes de elegir.",
+      "pastel": "menta"
+    }
+  ],
+  "articles": [
+    {
+      "id": "leer-etiqueta",
+      "category": "Ingredientes",
+      "title": "Cómo leer una etiqueta cosmética",
+      "deck": "Lo que conviene mirar antes de elegir un producto.",
+      "paragraphs": [
+        "Empieza por el nombre y la función declarada del producto. Dos frascos de apariencia similar pueden tener distintas indicaciones. Después, revisa el contenido neto y la lista de ingredientes de la presentación que vas a comprar.",
+        "Si buscas evitar un ingrediente, comprueba la lista exacta; la descripción corta, el aroma y el color no reemplazan la etiqueta. Conserva el envase para tener a mano el lote, los datos del responsable y las precauciones si surgen dudas.",
+        "Antes de pedir, anota tres preguntas: ¿qué presentación es?, ¿cómo indica usarla el envase? y ¿qué precauciones trae?"
+      ]
+    },
+    {
+      "id": "rutina-facial",
+      "category": "Rostro",
+      "title": "Una rutina facial que sí cabe en tu día",
+      "deck": "Una forma sencilla de ordenar tus productos sin añadir pasos por inercia.",
+      "paragraphs": [
+        "Haz una lista de lo que usas en una semana normal. Por cada producto, anota su función declarada y cuándo lo usas. Si dos cumplen el mismo papel, no hay razón para comprar ambos solo para completar una colección.",
+        "Si te interesa incorporar un tónico o un sérum, revisa primero lo que indica su envase. “Facial” identifica la zona de uso y no te dice por sí solo qué orden ni frecuencia tiene sentido para la fórmula.",
+        "Elige una pregunta concreta para tu próxima compra: formato, uso o lista de ingredientes. No necesitas compartir información médica para pedir una ficha."
+      ]
+    },
+    {
+      "id": "crema-o-manteca",
+      "category": "Cuerpo",
+      "title": "Crema, leche o manteca: cómo decidir",
+      "deck": "Elige el formato que te gusta usar, no el que suena más elaborado.",
+      "paragraphs": [
+        "Empieza por tu gesto: ¿quieres un producto para un momento tranquilo o uno que puedas usar sin complicarte? Consulta la descripción de la textura y el modo de uso, en lugar de suponerlos por el nombre.",
+        "Compara formatos por cantidad equivalente si buscas entender el precio. Un frasco y una botella pueden parecer similares, pero la cifra que sirve para compararlos está en el contenido neto.",
+        "Si estás comprando para otra persona, pregunta primero qué textura prefiere. Es el tipo de detalle que hace que un regalo se use."
+      ]
+    },
+    {
+      "id": "noche-sin-prisa",
+      "category": "Rostro",
+      "title": "El ritual nocturno, sin prisa",
+      "deck": "Cómo ordenar tus productos de noche desde la etiqueta.",
+      "paragraphs": [
+        "Deja a la vista solo lo que decides usar por la noche y revisa las indicaciones de cada envase. Que una pieza se llame “nocturna” no te dice si debe combinarse con otra o cuántas veces aplicarla.",
+        "Si ya tienes un producto que te gusta, guarda el nombre completo y su presentación para reponerlo sin confusiones. Una foto de la etiqueta también sirve para recordar qué versión elegiste.",
+        "Para conocer el Elixir Nocturno, pide la etiqueta y la presentación exacta. Decide con esa información, no con promesas genéricas."
+      ]
+    },
+    {
+      "id": "regalo-cuidado",
+      "category": "Cuerpo",
+      "title": "Cómo elegir un regalo de cuidado",
+      "deck": "Pregunta por los gustos de quien lo recibe y por el plazo de entrega.",
+      "paragraphs": [
+        "Una buena pista es lo que la persona ya disfruta: un formato de ducha, una manteca corporal o un producto facial conocido. Si dudas, elige por textura y formato, no por una promesa de resultado.",
+        "Si el pedido va a viajar, confirma el destino y el día para el que lo necesitas antes de pagar. Separa el precio de los productos del costo de envío y comprueba la presentación de cada pieza.",
+        "Por WhatsApp puedes indicar qué formato buscas, para cuándo lo quieres y, si necesitas envío, tu código postal."
+      ]
+    },
+    {
+      "id": "botanico-sin-adivinar",
+      "category": "Ingredientes",
+      "title": "Botánico no es la lista de ingredientes",
+      "deck": "La inspiración cuenta una historia. La etiqueta explica qué estás eligiendo.",
+      "paragraphs": [
+        "“Botánico” describe una inspiración o un tipo de ingrediente; no identifica la fórmula completa, su concentración ni sus indicaciones. Pide la lista de la presentación específica si ese detalle influye en tu compra.",
+        "En SEFIROTS compartiremos las fichas por producto conforme podamos confirmar la información del envase. No sustituiremos una lista faltante por ingredientes destacados de otra fórmula.",
+        "Antes de consultar, verifica el nombre exacto. Si una referencia tiene varios nombres informales, el que está en la etiqueta evita confusiones."
+      ]
+    }
+  ]
+}
