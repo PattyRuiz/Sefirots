@@ -1,0 +1,36 @@
+name: Publicar web mejorada
+"on": workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descomprimir y publicar
+        shell: bash
+        run: |
+          set -euo pipefail
+          cp CNAME /tmp/CNAME.respaldo
+          rm -rf /tmp/sefirots-web
+          mkdir -p /tmp/sefirots-web
+          unzip -q SEFIROTS-web-mejorada-publicar.zip -d /tmp/sefirots-web
+          echo "Contenido del ZIP:"
+          find /tmp/sefirots-web -type f | sort
+          SRC="$(dirname "$(find /tmp/sefirots-web -name index.html -type f | awk '{print length, $0}' | sort -n | head -n 1 | cut -d' ' -f2-)")"
+          test -f "$SRC/index.html"
+          test -d "$SRC/assets"
+          test -d "$SRC/videos"
+          cp "$SRC/index.html" ./index.html
+          rm -rf ./assets ./videos
+          cp -R "$SRC/assets" ./assets
+          cp -R "$SRC/videos" ./videos
+          cp /tmp/CNAME.respaldo ./CNAME
+          rm -f ./SEFIROTS-web-mejorada-publicar.zip
+          rm -f ./.github/workflows/publicar-web.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- index.html assets videos CNAME SEFIROTS-web-mejorada-publicar.zip .github/workflows/publicar-web.yml
+          git status --short
+          git commit -m "Publica web mejorada SEFIROTS"
+          git push origin HEAD:main
